@@ -1,1 +1,1 @@
-[HOME](https://github.com/daveseah/project-1401/wiki)
+[The Project - Goals](https://github.com/daveseah/project-1401/wiki)

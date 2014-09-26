@@ -1,6 +1,2 @@
-(this is draft documentation that will get merged into its own section when it's ready)
+This section details the development tools and environment I'm using and how I understand them to work.
 
-[mimosa]:http://mimosa.io/
-[durandal]:http://durandaljs.com/
-[node]:http://nodejs.org/
-[bower]:http://bower.io/

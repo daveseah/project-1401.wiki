@@ -43,3 +43,4 @@ You'll see some other script tags, but they are not related to running our code.
 
 Anyway, code execution continues in `/javascripts/app/main.js`, but you may have seen that there are TWO locations where this file exists. The one you want is in `/assets/apps/javascript/main.js`. If Mimosa is running (e.g. `mimosa watch -s`), it will notice your edit and copy/process the file to the `public` directory, which is the directory that our development Node server is actually serving files from. Remember: **edit the files in `/assets`, not `/public`.**
 
+&raquo; NEXT: [BASICS: DURANDAL](https://github.com/daveseah/project-1401/wiki/Basics:Durandal)

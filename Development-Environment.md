@@ -17,3 +17,5 @@ As in traditional development environments, these sources are read from the sour
 While it's possible to just edit an index.html file and load scripts via the <script> tag, modern web development makes use of many template-driven source files and javascript libraries, each with its own set of dependencies. Project 1401 uses such a build tool called [Mimosa][mimosa], which itself is built using [NodeJS][node]. These are both command-line tools that do a lot of behind-the-scenes work.
 
 
+
+

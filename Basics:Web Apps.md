@@ -7,7 +7,7 @@ If you're an experienced developer but are new to web development like me, you m
 
 Project 1401 is an HTML5/Javascript video game that runs in a web browser. Like any content viewed in a web browser, there is a single HTML page that defines the layout of elements on the page and any included media elements. It is the same for Project 1401; our source code is comprised of:
 
-* a single HTML5 document called index.hbs that loads everything
+* a single HTML5 document called `index.hbs` that loads everything
 * a few HTML5 document fragments, which are loaded as "views" in the web application
 * a whole lot of Javascript, both our own code and third-party libraries
 * related assets such as sprite sheets, sound files, etc

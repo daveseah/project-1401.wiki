@@ -1,3 +1,15 @@
+[durandal]:http://durandaljs.com
+[yeoman]:http://yeoman.io/
+[mimosa]:http://mimosa.io
+[express]:http://expressjs.com/
+[coffee]:http://coffeescript.org/
+[handlebars]:http://handlebarsjs.com/
+[require]:http://requirejs.org/
+[mvc]:http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller
+[mvvm]:http://en.wikipedia.org/wiki/Model_View_ViewModel
+[databind]:http://en.wikipedia.org/wiki/Data_binding
+[ko]:http://knockoutjs.com/
+
 #### 3. Durandal Code Startup
 
 Back in `index.hbs`, the line that loads and runs `/assets/javascripts/app/main.js` looks like this:

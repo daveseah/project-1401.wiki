@@ -12,7 +12,15 @@ Project 1401 is an HTML5/Javascript video game that runs in a web browser. Like 
 * a whole lot of Javascript, both our own code and third-party libraries
 * related assets such as sprite sheets, sound files, etc
 
-As in traditional development environments, these sources are read from the source directories and compiled into runnable code that are stored in an output directory. In Project 1401, the source code and related assets are contained in a folder called `assets`, and it is all magically copied to the `public` directory in a form that can be readily served by the NodeJS web server to the destination web browser.
+#### File Locations
+
+As in traditional development environments, these sources are read from the source directories and compiled into runnable code that are stored in an output directory.
+
+In Project 1401, the actual project working directory is located in a subfolder called `buildsys`. The root level of the repo is for storing project metadata like README.MD and LICENSE.MD. I also store my SublimeText project and workspace files there; they are ignored by the `.gitignore` file.
+
+From here onward, I'm not going to mention `buildsys`; I'll assume you're just in there doing your commands. 
+
+The source code and related assets are contained in a folder inside it called `assets`, and it is all magically copied to the `public` directory in a form that can be readily served by the NodeJS web server to the destination web browser.
 
 While it's possible to just edit an index.html file and load scripts via the `script` tag, modern web development makes use of many template-driven source files and javascript libraries, each with its own set of dependencies. Project 1401 uses such a build tool called [Mimosa][mimosa], which itself is built using [NodeJS][node]. These are both command-line tools that do a lot of behind-the-scenes work.
 

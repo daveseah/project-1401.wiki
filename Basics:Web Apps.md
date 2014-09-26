@@ -26,6 +26,6 @@ The source code and related assets are contained in a folder inside it called `a
 
 While it's possible to just edit an index.html file and load scripts via the `script` tag, modern web development makes use of many template-driven source files and javascript libraries, each with its own set of dependencies. Project 1401 uses such a build tool called [Mimosa][mimosa], which itself is built using [NodeJS][node]. These are both command-line tools that do a lot of behind-the-scenes work.
 
-
+&raquo; NEXT: [Basics:Mimosa]()
 
 

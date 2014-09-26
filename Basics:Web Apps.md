@@ -3,7 +3,7 @@
 [node]:http://nodejs.org/
 [bower]:http://bower.io/
 
-If you're an experienced developer but are new to web development like me, you may find this section helpful in understanding how the tools fit together.
+If you're a somewhat-experienced developer like me, but are new to web development, you may find the entire "BASICS" section helpful in understanding how the tools fit together. Let's start by defining what it is we're making: a web application that happens to be a game.
 
 Project 1401 is an HTML5/Javascript video game that runs in a web browser. Like any content viewed in a web browser, there is a single HTML page that defines the layout of elements on the page and any included media elements. It is the same for Project 1401; our source code is comprised of:
 
@@ -11,6 +11,8 @@ Project 1401 is an HTML5/Javascript video game that runs in a web browser. Like 
 * a few HTML5 document fragments, which are loaded as "views" in the web application
 * a whole lot of Javascript, both our own code and third-party libraries
 * related assets such as sprite sheets, sound files, etc
+
+We don't technically need to use a Web App Framework to write a game in Javascript, but it will make it much easier to write maintainable, modular Javascript code. That is really important to me.
 
 #### File Locations
 

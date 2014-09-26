@@ -4,7 +4,7 @@
 
 * Crockford's [Javascript resources website](http://javascript.crockford.com/) is a good place to start browsing related topics.
 
-* For high signal-to-noise news on Javascript and related projects, Cooper Press' [JavaScript Weekly](http://javascriptweekly.com/) is a once-a-week newsletter packaged with articles about the evolution of the language and related tools. I also subscribe to [HTML5 Weekly](http://html5weekly.com/) and [StatusCode](http://statuscode.org); the latter is particularly fun if you love computer language design.
+* For high signal-to-noise news on Javascript and related projects, Cooper Press' [JavaScript Weekly](http://javascriptweekly.com/) is a once-a-week newsletter packaged with articles about the evolution of the language and related tools. I also subscribe to [HTML5 Weekly](http://html5weekly.com/) and [StatusCode](http://statuscode.org); the latter is particularly fun if you love general programming / computer language design topics.
 
 
 

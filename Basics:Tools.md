@@ -1,4 +1,4 @@
-I think it's helpful to understand what each tool does, and how it fits into the development tool chain. Keep in mind that all these tools are run from the command line.
+Now that we've generally defined what a Web App is, I think it's helpful to explain how each tool in the tool chain contributes to our development effort. All these tools are run from the command line.
 
 **Your Project Folder**
 : In general, all the source and compiled assets are stored in a single directory which we'll call the "local folder". When issuing commands in the terminal window, you'll want your current working folder to be the local folder, otherwise your development tools will not work. There are several hidden folders in the local folder that your development tools will look for. 

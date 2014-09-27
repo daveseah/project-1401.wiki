@@ -24,4 +24,6 @@ There are two types of packages in Project 1401, each with its own package manag
 
 [DOUBLECHECK] When **adding a new module**, you generally use a package manager to load it for you and update the corresponding dependencies file. For a node module, which you would need when extending the Node server or adding a Mimosa build-tool component, that file is always `package.json` and you would add the module using `npm install <modulename> --save`. If you are trying out a new Javascript library in the web brower, you would use the `mimosa:bower install <packagename> --save`. The `--save` parameter tells the package tool to update the `package.json` or `bower.json` file for you. 
 
+Now that we have some understanding of what the tools do in our tool chain, let's examine how the Mimosa Web Server actually serves the web app files to the browser.
+
 &raquo; NEXT [BASICS: MIMOSA](https://github.com/daveseah/project-1401/wiki/Basics:Mimosa)

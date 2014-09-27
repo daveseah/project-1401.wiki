@@ -12,9 +12,10 @@
 
 #### 3. Durandal Code Startup
 
-Back in `index.hbs`, the line that loads and runs `/assets/javascripts/app/main.js` looks like this:
+Back in `index.hbs`, the critical script line is this one:
 ~~~
-<script src="/javascripts/vendor/requirejs/require.js" data-main="/javascripts/app/main.js"></script>
+<script src="/javascripts/vendor/requirejs/require.js" 
+data-main="/javascripts/app/main.js"></script>
 ~~~
 The actual script being loaded is `require.js`, which is told to load our `main.js` file. [RequireJS][require] is a really important Javascript script because it allows us to write in modular Javascript easily. It basically manages the load order of multiple scripts, including ones that are defined using a "modular format". The upshot of this is that you can have separate Javascript files for each "module" your define, and let RequireJS manage the correct order of loading for you. Otherwise, you would have to write messy synchronous loaders. 
 

@@ -41,6 +41,8 @@ If you look at the contents of `views/index.hbs`, you'll see a lot of familiar H
 
 You'll see some other script tags, but they are not related to running our code. But if you're curious, the `{{#reload}}` tag is related to the "live reload" feature in Mimosa, and the `{{#optimize}}` tag is related to loading an optimized version of Javascript that's generated with `mimosa --optimize`. For development purposes, we aren't going to be using the optimized output because we WANT to keep all our files separate. This is helpful for debugging in Chrome, which we'll get into later.
 
-Anyway, code execution continues in `/javascripts/app/main.js`, but you may have seen that there are TWO locations where this file exists. The one you want is in `/assets/apps/javascript/main.js`. If Mimosa is running (e.g. `mimosa watch -s`), it will notice your edit and copy/process the file to the `public` directory, which is the directory that our development Node server is actually serving files from. Remember: **edit the files in `/assets`, not `/public`.**
+Getting back to code execution, it continues in `/javascripts/app/main.js`. You may have noticed that there are TWO locations where this file exists. The one you want is in `/assets/apps/javascript/main.js`. If Mimosa is running (e.g. `mimosa watch -s`), it will notice your edit and copy/process the file to the `public` directory, which is the directory that our development Node server is actually serving files from. Remember: **edit the files in `/assets`, not `/public`.**
+
+At this point, Mimosa has served the `index.hbs` and linked files to your web browser. The next piece of our code to run is in `/assets/apps/javascript/main.js`, though technically it is the **RequireJS** library that handles that for us.
 
 &raquo; NEXT: [BASICS: DURANDAL](https://github.com/daveseah/project-1401/wiki/Basics:Durandal)

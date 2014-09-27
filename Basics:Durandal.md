@@ -105,3 +105,24 @@ As a practical example, the route `myroute` is used by Durandal to load a View c
 This is super cool and very powerful, but ironically we don't really use it in Project 1401. It's just part of the framework we have to deal with when determining where to insert our OWN code. That's the next section.
 
 #### 4b. Durandal Code Execution within a ViewModel
+
+Javascript code execution with the ViewModel associated with the "shell" route, as seen in this line in `main.js`:
+~~~
+`app.setRoot('viewmodels/shell', 'entrance')`
+~~~
+There are two files that are associated with this route, and Durandal magically loads these files through some behind-the-scenes magic:
+~~~
+    /assets/javascripts/app/viewmodels/shell.js
+    /assets/javascripts/app/views/shell.html
+~~~
+The `shell.js` file sets up the Durandal navigation by defining routes. These show up as pretty tabs, each having its own View and ViewModel associated with it. This shell will be used to load the actual viewmodel and view files that can be navigated to in the tabbed navigation.
+
+From this point on, the execution of code is managed by Durandal. It expects that `shell.js` returns an object that has [certain functions defined](http://durandaljs.com/documentation/Hooking-Lifecycle-Callbacks) to respond to web app events. These functions are called by Durandal when a view is loaded or removed, when it is good and ready. Shell itself then defines a routing map which specifies other modules (consisting of a viewmodel and a view) that will be loaded INSIDE the shell.
+
+So far, our `shell.js` file defines only a single route named `welcome`. Code execution technically continues there after `welcome.js` is loaded into the browser and the view `welcome.html` has been completely rendered into the browser. **This is where we will insert our own code**, finally, by adding a new handler to `shell.js` called `compositionComplete`. 
+
+I haven't talked at all about using views and viewmodels for a traditional web application, because it's not that essential (at this point, anyway) to starting to make our game. I guess I will get into it when I need to do HTML UI programming, but right now there's more to do.
+
+
+
+

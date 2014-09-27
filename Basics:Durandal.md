@@ -119,9 +119,9 @@ The `shell.js` file sets up the Durandal navigation by defining routes. These sh
 
 From this point on, the execution of code is managed by Durandal. It expects that `shell.js` returns an object that has [certain functions defined](http://durandaljs.com/documentation/Hooking-Lifecycle-Callbacks) to respond to web app events. These functions are called by Durandal when a view is loaded or removed, when it is good and ready. Shell itself then defines a routing map which specifies other modules (consisting of a viewmodel and a view) that will be loaded INSIDE the shell.
 
-So far, our `shell.js` file defines only a single route named `welcome`. Code execution technically continues there after `welcome.js` is loaded into the browser and the view `welcome.html` has been completely rendered into the browser. **This is where we will insert our own code**, finally, by adding a new handler to `shell.js` called `compositionComplete`. 
+So far, our `shell.js` file defines only a single route named `welcome`. Code execution technically continues there after `welcome.js` is loaded into the browser and the view `welcome.html` has been completely rendered into the browser. **This is where we will insert our own code**, finally, by adding a new handler to `shell.js` called `compositionComplete` that itself calls a function in our viewmodel to kick-off the whole process. That will come in the next commit to the repo.
 
-I haven't talked at all about using views and viewmodels for a traditional web application, because it's not that essential (at this point, anyway) to starting to make our game. I guess I will get into it when I need to do HTML UI programming, but right now there's more to do.
+**NOTE:** I haven't talked at all about using views and viewmodels for a traditional web application, because it's not that essential (at this point, anyway) to starting to make our game. I guess I will get into it when I need to do HTML UI programming, but right now there's more to do.
 
 
 

@@ -10,16 +10,6 @@
 [databind]:http://en.wikipedia.org/wiki/Data_binding
 [ko]:http://knockoutjs.com/
 
-## Mimosa Flow of Control
-
-Whenever I dig into new code, the first question on my mind is "where does code execution start?". The Project 1401 Repo is a DurandalJS-based web app that's built with the MimosaJS development tool; I'll list the startup sequence right up to the point where the game engine code actually gets control.
-
-### Directory Organization
-
-The 1401 repo contains a directory called `buildsys`, which is where you should cd into to run the `mimosa` commands. From here on, I'll refer to pathnames and directories relative to `buildsys`. For example, if I mention the directory `/assets`, that's really in `project-1401/buildsys/assets`. 
-
-### Run the Code
-
 I'm assuming you've already successfully compiled and run the project by cd'ing to the project directory in Terminal, typing `mimosa watch -s` and then opening `http://localhost:3000` in Chrome. If you see the tabbed Durandal interface pop-up in the browser, you're good! The `-s` option can be written as `--server` also; it tells `mimosa watch` to spawn a NodeJS server by loading the `server.js` file.
 
 ### Code Startup Sequence

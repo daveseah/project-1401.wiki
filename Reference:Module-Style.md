@@ -8,7 +8,7 @@ define ([
 
 /**	NAME OF MODULE **********************************************************\
 
-	What does this module due, anyway?
+	What does this module do, anyway?
 
 /** PUBLIC API **************************************************************/
 

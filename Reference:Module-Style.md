@@ -1,3 +1,4 @@
+~~~ javascript
 /* filename of this module */
 define ([
 	'game/sys/renderer'			// module dependency
@@ -85,3 +86,4 @@ define ([
 /** RETURN MODULE DEFINITION FOR REQUIREJS ***********************************/
 	return MGR;
 });
+~~~

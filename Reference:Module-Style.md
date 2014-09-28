@@ -6,6 +6,7 @@ define ([
 	RENDERER					// module object to use
 ) {
 
+///////////////////////////////////////////////////////////////////////////////
 /**	NAME OF MODULE **********************************************************\
 
 	What does this module due, anyway?

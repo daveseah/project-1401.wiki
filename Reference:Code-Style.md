@@ -27,8 +27,13 @@ return API;
 
 After the API section, you can create variables and functions. Since the entirety of the module is wrapped in an anonymous function (see the define block at the very top), that means every variable and function created is scoped inside it. You don't have to worry about polluting global space (aka the `window` object in the DOM).
 
-Furthermore, if you call any functions from the API object functions, through the magic of Javascript closures you can access all these functions and variables. Keep in mind, though, that there's a single instance of all these functions and values. I tend to use the modules as factories, so the private code is all black box factory stuff that manages itself. 
+Furthermore, if you call any functions from the API object functions, through the magic of Javascript closures you can access all these functions and variables. Keep in mind, though, that there's a single instance of all these functions and values. I tend to use the modules as factories, so the private code is all black box factory stuff that manages itself.
+
+Here's a condensed example that creates objects using private module functions and variables, returning them to the caller of the module through `MakeObject()`;
 ~~~javascript
+// public module object
+var API = {};
+// private module code
 var m_collection = {};
 var m_array = [];
 var m_object_counter = 0;
@@ -40,13 +45,28 @@ function API_MakeObject ( nameOfObject ) {
     return obj;
 }
 function m_NewObject ( nameOfObj ) {
+    if (m_collection[nameOfObj]) {
+        console.error(nameOfObj,'already exists');
+        return;
+    }
     var new_obj = {
         name: nameOfObj,
         id: m_object_counter++,
         mode: MODE_INIT
     };
+    m_array.push(new_obj);
+    m_collection[nameOfObj]=new_obj;
     return new_obj;
 }
+// export module
+   API.MakeObject = API_MakeObject; // does the job, but doesn't tell you what the parameters are
+   API.MakeObject = function ( stringName ) {
+       // this is clearer, though more verbose and slower
+       return API_MakeObject ( stringName );
+   };
+
+   return API;
+   // end of module
 ~~~
 The rules: 
 

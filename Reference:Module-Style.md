@@ -1,4 +1,3 @@
-~~~ javascript
 /* filename of this module */
 define ([
 	'game/sys/renderer'			// module dependency
@@ -8,8 +7,10 @@ define ([
 
 /**	NAME OF MODULE **********************************************************\
 
-	What does this module do, anyway?
+	What does this module due, anyway?
 
+
+///////////////////////////////////////////////////////////////////////////////
 /** PUBLIC API **************************************************************/
 
 	var MGR = {};	// MGR, FACTORY, or CLASS
@@ -34,12 +35,14 @@ define ([
 	};
 
 
+///////////////////////////////////////////////////////////////////////////////
 /** MODULE PRIVATE VARIABLES ************************************************/
 
 	var m_array = [];		// all module vars begin with m_, underscore lc
 	var CONSTANT = 123;		// module-wide constants are all upper-case
 
 
+///////////////////////////////////////////////////////////////////////////////
 /** MODULE PRIVATE FUNCTIONS ************************************************/
 
 /// REQUIRED RUNTIME METHODS /////////////////////////////////////////////////
@@ -78,7 +81,7 @@ define ([
 	}
 
 
+///////////////////////////////////////////////////////////////////////////////
 /** RETURN MODULE DEFINITION FOR REQUIREJS ***********************************/
 	return MGR;
 });
-~~~

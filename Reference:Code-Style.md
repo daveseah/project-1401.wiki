@@ -42,7 +42,8 @@ function API_MakeObject ( nameOfObject ) {
 function m_NewObject ( nameOfObj ) {
     var new_obj = {
         name: nameOfObj,
-        id: m_object_counter++
+        id: m_object_counter++,
+        mode: MODE_INIT
     };
     return new_obj;
 }

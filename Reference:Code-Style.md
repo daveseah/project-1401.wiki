@@ -67,9 +67,11 @@ function m_NewObject ( nameOfObj ) {
     return new_obj;
 }
 // export module
-   API.MakeObject = API_MakeObject; // does the job, but doesn't tell you what the parameters are
    API.MakeObject = function ( stringName ) {
-       // this is clearer, though more verbose and slower
+       if (typeof stringName!==='string') {
+           console.log("must pass string as first parameter");
+           return;
+       }
        return API_MakeObject ( stringName );
    };
 

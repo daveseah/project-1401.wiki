@@ -66,7 +66,7 @@ function m_NewObject ( nameOfObj ) {
     m_collection[nameOfObj]=new_obj;
     return new_obj;
 }
-// export module
+// export module (see API code conventions section)
    API.MakeObject = function ( stringName ) {
        if (typeof stringName!==='string') {
            console.log("must pass string as first parameter");

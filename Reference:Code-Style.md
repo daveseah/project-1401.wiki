@@ -14,16 +14,22 @@ I found there are three main contexts for establishing my coding conventions, wh
 
 The main code contexts are **api**, **module** and **class**. You can see these referenced in the [module style][modstyle] page.
 
-### API Code Conventions
+### API Code Context Conventions
 
 For most of my top-level game system modules, I'm returning an object with functions attached to it. This is what I refer to as the "API" object, and the pattern looks like this:
 ~~~ javascript
 var API = {};
 API.propertyLikeThis = 123;
-API.FunctionLikeThis = function () {
+API.FunctionLikeThis = function ( myVariable ) {
 };
 return API;
 ~~~
+The rules:
+
+* Exported functions use `NamesLikeThis`
+* Exported function names use anonymous functions so the parameters are visible in the API declaration.
+* Do any run-time type checking here too, so reading the function will give hints to its proper use, as opposed to burying it elsewhere.
+* Passed variable names are `variablesLikeThis`. Internal variables are `variables_like_this`. This is a general convention.
 
 ### Module Code Conventions
 

@@ -1,7 +1,7 @@
 # Documentation
 * [About the Project](/daveseah/project-1401/wiki)
 * [Dev Environment](/daveseah/project-1401/wiki/Dev-Environment)
-  * [Web App Basics]/daveseah/project-1401/wiki/Basics:Web-Apps)
+  * [Web App Basics](/daveseah/project-1401/wiki/Basics:Web-Apps)
   * [Tool Basics](/daveseah/project-1401/wiki/Basics:Tools)
   * [Mimosa Basics](/daveseah/project-1401/wiki/Basics:Mimosa)
   * [Durandal Basics](/daveseah/project-1401/wiki/Basics:Durandal)

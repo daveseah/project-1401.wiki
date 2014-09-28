@@ -14,4 +14,4 @@ Check the Documentation Sidebar to the right for detailed information.
 
 A lot of the code is adapted from the ongoing [Science Through Technology Enhanced Play (STEP)][step] project. The education consultancy [Inquirium][inq] is developing the browser-based client for the primary investigators at UCLA and Indiana University. I am contracted as the lead developer for Inquirium for this project.
 
-This project does not contain any of the STEP-specific material; it is is just the presentation engine cleaned-up a bit and released under the permissive MIT License. The STEP code will ultimately be released as open source as well under [REMAP](https://github.com/remap/) at the conclusion of this project. 
+Project 1401 does not contain any of the STEP-specific material; it is is just the presentation engine cleaned-up a bit and released under the permissive MIT License. The STEP code will ultimately be released as open source as well under [REMAP](https://github.com/remap/) at the conclusion of this project. 

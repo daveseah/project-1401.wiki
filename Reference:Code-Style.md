@@ -39,14 +39,17 @@ Furthermore, if you call any functions from the API object functions, through th
 
 Here's a condensed example that creates objects using private module functions and variables, returning them to the caller of the module through `MakeObject()`;
 ~~~javascript
-// public module object
+// export module object (see API code conventions section)
 var API = {};
-// private module code
+
+// private module vars
 var m_collection = {};
 var m_array = [];
 var m_object_counter = 0;
 var MODE_INIT = 0;
 var MODE_RUN = 1;
+
+// private module functions
 function API_MakeObject ( nameOfObject ) {
     var name_obj = nameOfObject || 'default name';
     var obj = m_NewObject ( name_obj );

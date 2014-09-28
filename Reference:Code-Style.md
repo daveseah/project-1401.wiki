@@ -4,6 +4,8 @@ Because Javascript provides no compile-time type checking (and I am purposefully
 
 I also think functions and variables should be grouped by purpose, not listed alphabetically, particularly in a learning context. This helps illuminate the concepts behind the architecture, and provides a place where one can insert helpful comment block that reminds us how it's used. This is better explained on the [Reference:Module Style][modstyle] page.
 
+I like to avoid nested code blocks as much as possible, because who likes counting brackets? I use structures that return early, and I avoid defining functions inside of object literals because they look horrible.
+
 ## Code Contexts
 
 The RequireJS module format (also known as Asynchronous Model Definition or [AMD](http://requirejs.org/docs/whyamd.html)) has just the requirement of returning some kind of object. However, with Javascript's prototypal inheritance, closures, lack of block scope, and the context-based mystery of what `this` means, making a module that makes SENSE wasn't very obvious to me at first.

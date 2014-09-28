@@ -1,25 +1,43 @@
+This is the format I use for the requireJS modules in Project 1401. It deviates from the Javascript code standards I've seen in the use of `FunctionNamesLikeThis` instead of `functionNamesLikeThis`, because I am using names as memory triggers for whether or not I should be accessing them a certain way. I don't need to remember whether the language design itself reflects my intended use, as [dcrockford's suggested standards](http://javascript.crockford.com/code.html) lean toward.
+
+The organization of the module generally flows as follows:
+
+* dependency block
+* module description
+* public object (to be returned as module object)
+* local classes (not shown here)
+* private variables
+* private functions
+* return public object
+
+NOTE: The public object use short anonymous function attachments instead of directly hooking to the private functions themselves, largely because I like the way it syntax highlights better over performance; this codebase leans more toward structural clarity than performance.
+
+NOTE: The width is 80 columns. I have a Sublime Text snippet that generates the comment formats so I can be consistent in their use. Each subsection has two spaces after it instead of one; use three if you want greater clarity. This is my graphic design side insisting on modular clarity.
+
+NOTE: In general, the modules return an "API Object" that can have the methods invoked. It's impossible to access the private functions, which is nice, and the power of Javascript closures still makes the internal variables accessible inside the code itself. There is a SINGLE INSTANCE that is shared with all other modules that use it as a dependency, which is just what we want most of the time. If you want multiple instances, you will have to come up with a way to invoke this. Several modules in Project 1401 do this by creating a "MakeNewObject" type of method that does just that.
+
 ~~~ javascript
 /* filename of this module */
 define ([
 	'game/sys/renderer'			// module dependency
 ], function ( 
-	RENDERER					// module object to use
+	RENDERER					// module object to use below
 ) {
 
 ///////////////////////////////////////////////////////////////////////////////
 /**	NAME OF MODULE **********************************************************\
 
-	What does this module due, anyway?
+	What does this module do?
 
 
 ///////////////////////////////////////////////////////////////////////////////
 /** PUBLIC API **************************************************************/
 
-	var MGR = {};	// MGR, FACTORY, or CLASS
+	var MGR = {};	// use MGR, FACTORY, API, whatever makes sense
 	MGR.name = "codepath.modulename";
 
 ///	SUBGROUP ////////////////////////////////////////////////////////////////
-///	This subgroup of functions is for blah blah
+///	this is a group of related functions
 
 //	- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 /*/	Function Name Parameters
@@ -49,27 +67,11 @@ define ([
 
 /// REQUIRED RUNTIME METHODS /////////////////////////////////////////////////
 
+//	- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 /*/	m_Initialize ( spec )
 	m_Initialize is called by MGR.Initialize etc
 /*/	function m_Initialize ( myVariable ) {
-
-		// all module function names begin with m_ and use CamelCase afterwards
-		// function names are generally UpperCaseCamelCase, which is different
-		// from traditional Javascript which uses lowerCaseCamelCase for
-		// all functions/methods/properties except for constructor functions. 
-		// see http://javascript.crockford.com/code.html
-
-		// all passed variables into a function/method use lowerCaseCamelCase
-		// all local variables use underscore_for_space variable naming
-		// all public class methods use UpperCamelCase
-		// all public class properties use lowerCamelCase
-		// all private class methods use PRI_UpperCamelCase
-		// all private class properties use _lower_underscore_separated
-		// getters use PropertyName()
-		// setters use SetPropertyName()
-		// static class variables are attached to the constructor function
-		// modules exporting classes export the exact same function name
-
+		console.assert(myVariable,"required myVariable not passed");
 	}
 
 
@@ -86,6 +88,6 @@ define ([
 ///////////////////////////////////////////////////////////////////////////////
 /** RETURN MODULE DEFINITION FOR REQUIREJS ***********************************/
 	return MGR;
-
+	
 });
 ~~~

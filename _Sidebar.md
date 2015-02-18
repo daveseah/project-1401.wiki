@@ -8,7 +8,7 @@
   * [Durandal Basics](/daveseah/project-1401/wiki/Basics:Durandal)
 3. Game System
   * Code location
-  * Game Loops & Game Steps
+  * System Loops
   * Main Modules
     * Renderer
     * VisualFactory

@@ -9,12 +9,11 @@
 3. Game System
   * Code location
   * Game Loops & Game Steps
-  * Modules
+  * Main Modules
     * Renderer
-    * SpriteFactory
-    * ModelFactory
+    * VisualFactory
     * PieceFactory
-
+    
 #### Appendices
 * [References](/daveseah/project-1401/wiki/References)
   * [Code Conventions](/daveseah/project-1401/wiki/Reference:Code-Style)

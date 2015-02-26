@@ -18,9 +18,9 @@ We don't technically need to use a Web App Framework to write a game in Javascri
 
 As in traditional development environments, these sources are read from the source directories and compiled into runnable code that are stored in an output directory.
 
-In Project 1401, the actual project working directory is located in a subfolder called `buildsys`. The root level of the repo is for storing project metadata like README.MD and LICENSE.MD. I also store my SublimeText project and workspace files there; they are ignored by the `.gitignore` file.
+In Project 1401, the actual project working directory is located in a subfolder called `build`. The root level of the repo is for storing project metadata like README.MD and LICENSE.MD. I also store my SublimeText project and workspace files there; they are ignored by the `.gitignore` file.
 
-From here onward, I'm not going to mention `buildsys`; I'll assume you're just in there doing your commands. 
+From here onward, I'm not going to mention `build`; I'll assume you're just in there doing your commands. 
 
 The source code and related assets are contained in a folder inside it called `assets`, and it is all magically copied to the `public` directory in a form that can be readily served by the NodeJS web server to the destination web browser.
 

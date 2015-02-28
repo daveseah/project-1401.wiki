@@ -1,5 +1,3 @@
-## Game Startup Events
-
 There is a very specific set of startup events issued by MASTER to GAMEMAIN:
 
 * `Connect (vmodel)` - An instance of the Durandal application viewmodel (the instance of `gameshell.js`, in this case) is passed. The viewmodel is useful if you need to modify the application framework itself or access any of its variables. The viewmodel will eventually be the interface to network services.

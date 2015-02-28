@@ -8,7 +8,11 @@ The technical goal of this project is two-fold:
 * Make a small video game using Javascript, HTML5.
 * Document the process, tools, and methodology that goes into it.
 
-Check the Documentation Sidebar to the right for detailed information.
+## About Me
+
+I'm an interactive designer that's worked professionally with scripting environments like Director, Flash, and now Javascript. I grew up during the 8-bit era, noodling around with Applesoft and 6502 assembly language. I went to school for both computer engineering and computer graphics fine art, then worked for a few years in the video game industry in design and management roles before burning out and going freelance. One of my regrets is not having made a game that I could say was my own, so that's what Project 1401 is about.
+
+I've never regarded myself as a hardcore developer, but I've implemented several fairly-complicated interactive educational programs using Director Lingo (ugh), Flash Actionscript V1 and V2, C#/XNA, and now Javascript. I see Project 1401 as an opportunity to consolidate my experience and improve my programming chops. 
 
 ## Acknowledgements
 

@@ -9,7 +9,7 @@
 3. Game System
   * [Bootstrap](/daveseah/project-1401/wiki/System:Bootstrap)
   * Code location
-  * System Loops
+  * [Game Loop](/daveseah/project-1401/wiki/System:Loops-and-Game-Events)
   * Main Modules
     * Renderer
     * VisualFactory

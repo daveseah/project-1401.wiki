@@ -14,7 +14,16 @@
     * Renderer
     * VisualFactory
     * PieceFactory
-    
+  * Support Modules
+    * Settings
+    * Autosystem
+    * Debug
+  * Supporting Objects
+    * Pieces
+    * Visuals
+    * Viewport
+    * Sysloop
+
 #### Appendices
 * [References](/daveseah/project-1401/wiki/References)
   * [Code Conventions](/daveseah/project-1401/wiki/Reference:Code-Style)

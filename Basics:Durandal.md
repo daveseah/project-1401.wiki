@@ -121,7 +121,11 @@ From this point on, the execution of code is managed by Durandal. It expects tha
 
 So far, our `shell.js` file defines only a single route named `welcome`. Code execution technically continues there after `welcome.js` is loaded into the browser and the view `welcome.html` has been completely rendered into the browser. **This is where we will insert our own code**, finally, by adding a new handler to our viewmodel` called `compositionComplete` that itself calls a function in our viewmodel to kick-off the whole game initialization process. That will come in the next commit to the repo.
 
-**NOTE:** I haven't talked at all about using views and viewmodels for a traditional web application, because it's not that essential (at this point, anyway) to starting to make our game. I guess I will get into it when I need to do HTML UI programming, but right now there's more to do.
+**NOTE:** I haven't talked at all about using views and viewmodels for a traditional web application, because it's not that essential (at this point, anyway) to starting to make our game.
+
+#### 5. Load Game and Startup
+
+Now that Durandal is initialized, we can load the game itself. See [Game System Bootstrap](/daveseah/project-1401/wiki/System:Bootstrap).
 
 
 

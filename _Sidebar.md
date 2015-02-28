@@ -7,6 +7,7 @@
   * [Mimosa Basics](/daveseah/project-1401/wiki/Basics:Mimosa)
   * [Durandal Basics](/daveseah/project-1401/wiki/Basics:Durandal)
 3. Game System
+  * [Bootstrap and Events](/daveseah/project-1401/wiki/Game-System)
   * Code location
   * System Loops
   * Main Modules

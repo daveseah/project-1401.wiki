@@ -17,3 +17,61 @@ demo/
 ~~~
 
 After `gaim-main.js` is loaded by MASTER, the game loop is started with a series of event calls. See [Game Loop](/daveseah/project-1401/wiki/System:Game-Loop) for the details.
+
+~~~
+    1401/
+    ├── settings.js
+    └── master.js . . . . . . . . . . . (4) load demo/game-main
+
+    └── common/
+        └── default-visual.png
+
+    └── js-extend/
+        ├── format.js
+        └── oop.js
+
+    └── objects/
+        ├── sysloop.js
+        ├── viewport.js
+        │
+        ├── pieces/
+        │   ├── movingpiece.js
+        │   ├── piece.js
+        │   └── protopiece.js
+        │
+        └── visuals/
+            └── sprite.js
+
+    └── system/
+        ├── autosystem.js
+        ├── debug.js
+        ├── piecefactory.js
+        ├── renderer.js
+        └── visualfactory.js
+
+
+    1401-games/
+    └── demo/
+
+        ├── game-main.js  . . . . . . . (5) GAME START
+        └── test01.js
+        
+        └── resources/
+            ├── bg.png
+            ├── crixa.png
+            ├── hk1.png
+            └── lbug.png
+
+    app/
+    ├── main.js . . . . . . . . . . . . (1) load shell.js
+     
+    └── viewmodels/
+        ├── gameshell.js  . . . . . . . (3) load master.js
+        ├── shell.js  . . . . . . . . . (2) set tab navigation
+        └── welcome.js
+     
+    └── views/
+        ├── gameshell.html
+        ├── shell.html
+        └── welcome.html
+~~~

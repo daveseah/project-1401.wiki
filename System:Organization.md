@@ -2,9 +2,9 @@ All the client-side Javascript code is located in the `assets/javascript` folder
 
 * **1401** - the game system  
 * **1401-games** - games that use the game system
-* app - the Durandal web application framework
-* vendor - client-side (browser) Javascript libraries, managed by Mimosa's copy of Bower
-* vendor-shimmed - unmanaged javascript files that are not suitable for management by Bower
+* **app** - the Durandal web application framework
+* **vendor** - client-side (browser) Javascript libraries, managed by Mimosa's copy of Bower
+* **vendor-shimmed** - unmanaged javascript files that are not suitable for management by Bower
 
 In other words, the **1401** directory is where the system-level code lives, and **1401-games** is where we write the actual game code. Right now there is a demo game (really my test platform) that is in `1401-games/demo`.
 

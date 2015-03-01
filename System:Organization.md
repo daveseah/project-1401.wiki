@@ -1,0 +1,45 @@
+* 1401/
+  * common/
+      * default-visual.png
+  * js-extend/
+      * format.js
+      * oop.js
+  * master.js
+  * objects
+      * pieces
+        * movingpiece.js
+        * piece.js
+        * protopiece.js
+      * sysloop.js
+      * viewport.js
+      * visuals
+        * sprite.js
+  * settings.js
+  * system
+      * autosystem.js
+      * debug.js
+      * piecefactory.js
+      * renderer.js
+      * visualfactory.js
+
+* 1401-games
+  * demo
+      * game-main.js
+      * resources
+        * bg.png
+        * crixa.png
+        * hk1.png
+        * lbug.png
+      * test01.js
+* app
+  * main.js
+  * viewmodels
+    * gameshell.js
+    * shell.js
+    * welcome.js
+  * views
+    * gameshell.html
+    * shell.html
+    * welcome.html
+* vendor
+* vendor-shimmed

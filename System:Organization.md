@@ -105,6 +105,6 @@ Here's a partial list of some of the libraries used in 1401:
 
 You will note there are two libraries, `vendor` and `vendor-shimmed`. The `vendor` directory is managed by Bower, and the other is managed by me. In some cases Bower doesn't do a great job of downloading and using a particular library. This is especially the case if that library was not written as a module. ThreeJS is a good example of that, so I copied it to `vendor-shimmed` and committed that specific version to the repository. 
 ~~~
-    vendor/ . . . . . . . . . . . . . . Bower-managed libraries (not in repo)
-    vendor-shimmed/ . . . . . . . . . . Manually-managed libraries (saved in repo)
+    vendor/ . . . . . . . . . Bower-managed libraries (not in repo)
+    vendor-shimmed/ . . . . . Manually-managed libraries (saved in repo)
 ~~~

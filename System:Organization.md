@@ -60,6 +60,7 @@ Currently there is just one "game" in the games folder which doesn't do much. Th
     └── demo/ . . . . . . . . . . . . . 'demo' game, loaded by gameshell.js
 
         ├── game-main.js  . . . . . . . ALWAYS loaded first; master game loop
+
         └── tests/  . . . . . . . . . . test code modules
             ├── 01.js . . . . . . . . . included by game-main
             └── 02.js . . . . . . . . . included by game-main

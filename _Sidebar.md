@@ -10,8 +10,8 @@
   * [Code location](/daveseah/project-1401/wiki/System:Organization)
   * [Bootstrap](/daveseah/project-1401/wiki/System:Bootstrap)
   * [Game Loop](/daveseah/project-1401/wiki/System:Game-Loop)
-  * Main Modules
-    * Renderer
+  * [Main Modules](/daveseah/project-1401/wiki/Main-Module)
+    * [Renderer](/daveseah/project-1401/wiki/MainModule-Renderer)
     * VisualFactory
     * PieceFactory
   * Support Modules

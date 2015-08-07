@@ -11,7 +11,7 @@
   * [Bootstrap](/daveseah/project-1401/wiki/System:Bootstrap)
   * [Game Loop](/daveseah/project-1401/wiki/System:Game-Loop)
   * [Main Modules](/daveseah/project-1401/wiki/Main-Modules)
-    * [Renderer](/daveseah/project-1401/wiki/Main-Module:-Renderer)
+    * [Renderer](/daveseah/project-1401/wiki/Module:Renderer)
     * VisualFactory
     * PieceFactory
   * Support Modules

@@ -6,6 +6,7 @@
   * [Tool Basics](/daveseah/project-1401/wiki/Basics:Tools)
   * [Mimosa Basics](/daveseah/project-1401/wiki/Basics:Mimosa)
   * [Durandal Basics](/daveseah/project-1401/wiki/Basics:Durandal)
+  * [Troubleshooting](/daveseah/project-1401/wiki/Troubleshooting)
 3. Game System
   * [Code location](/daveseah/project-1401/wiki/System:Organization)
   * [Bootstrap](/daveseah/project-1401/wiki/System:Bootstrap)

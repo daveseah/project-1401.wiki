@@ -6,7 +6,6 @@
   * [Tool Basics](/daveseah/project-1401/wiki/Basics:Tools)
   * [Mimosa Basics](/daveseah/project-1401/wiki/Basics:Mimosa)
   * [Durandal Basics](/daveseah/project-1401/wiki/Basics:Durandal)
-  * [Troubleshooting](/daveseah/project-1401/wiki/Troubleshooting)
 3. Game System
   * [Code location](/daveseah/project-1401/wiki/System:Organization)
   * [Bootstrap](/daveseah/project-1401/wiki/System:Bootstrap)
@@ -26,6 +25,8 @@
     * Sysloop
 
 #### Appendices
+* [Troubleshooting](/daveseah/project-1401/wiki/Troubleshooting)
+* [Useful Git Operations](/daveseah/project-1401/wiki/Using-Git)
 * [References](/daveseah/project-1401/wiki/References)
   * [Code Conventions](/daveseah/project-1401/wiki/Reference:Code-Style)
   * [Module Structure](/daveseah/project-1401/wiki/Reference:Module-Style)

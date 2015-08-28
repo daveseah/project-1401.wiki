@@ -4,7 +4,7 @@ FIRST: Git makes a lot more sense if you think about it as a magic file system p
 
 Some basic stuff you'll need to do with the 1401 repo after your initial clone:
 
-**Apply the Latest Version to your Code** - When you cloned 1401, Git set it as an "upstream" repo. You will need to do the following, assuming you're doing development in a branch called 'mybranch'.
+**Apply the Latest Version to your own repo** - When you cloned 1401, Git set it as an "upstream" repo. You will need to do the following, assuming you're doing development in a branch called 'mybranch'.
 
 * First, just to be safe, copy your entire project folder somewhere as a backup. Copy the folder for the entire project, so the all-important `.git` directory is preserved. 
 * `git fetch upstream` - grabs the changes from the project 1401 repo into your local repo, but doesn't actually touch your files in the working directory. This grabs all branches, including the 'master' branch

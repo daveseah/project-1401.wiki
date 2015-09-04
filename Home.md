@@ -1,6 +1,8 @@
 [step]:http://www.nsf.gov/awardsearch/showAward?AWD_ID=1323767
 [inq]:http://www.inquirium.net/
 
+Here are the [Installation Instructions](https://github.com/daveseah/project-1401/wiki/Installation)
+
 ## About the Project
 
 The technical goal of this project is two-fold:

@@ -28,7 +28,7 @@ The project-1401 directory has a folder called `build` that has all the source f
 
 #### Forking the Project
 
-If you want to build something on top of 1401, fork the project. If you add new code modules, I suggest putting them in a new subdirectory under 1401 so you can do a clean upstream fetch by [following these instructions](https://help.github.com/articles/syncing-a-fork/). 
+If you want to build something on top of 1401, fork the project. If you add new code modules, I suggest putting them in a new subdirectory under `assets/javascript` so you can do a clean upstream fetch by [following these instructions](https://help.github.com/articles/syncing-a-fork/). 
 
 #### Additional Documentation
 

@@ -1,6 +1,7 @@
 #### Documentation
 
 1. [About the Project](/daveseah/project-1401/wiki)
+  * [Installation](/daveseah/project-1401/wiki/Installation)
 2. Dev Environment
   * [Web App Basics](/daveseah/project-1401/wiki/Basics:Web-Apps)
   * [Tool Basics](/daveseah/project-1401/wiki/Basics:Tools)

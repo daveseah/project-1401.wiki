@@ -73,4 +73,4 @@ demo/
   test01.js         - game submodule, loaded by GAMEMAIN
 ~~~
 
-After `gaim-main.js` is loaded by MASTER, the game loop is started with a series of event calls. See [Game Loop](/daveseah/project-1401/wiki/System:Game-Loop) for the details.
+After `game-main.js` is loaded by MASTER, the game loop is started with a series of event calls. See [Game Loop](/daveseah/project-1401/wiki/System:Game-Loop) for the details.

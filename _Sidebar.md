@@ -24,6 +24,12 @@
     * Visuals
     * Viewport
     * Sysloop
+  * Decision Making Systems
+    * Think and Execute
+    * Referee
+    * Behavior Trees
+    * Messaging and Subscribing
+    * Watches
 
 #### Appendices
 * [Troubleshooting](/daveseah/project-1401/wiki/Troubleshooting)

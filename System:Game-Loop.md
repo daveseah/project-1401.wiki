@@ -27,7 +27,7 @@ Submodules created with SYSLOOP are called automatically *before* the main modul
 * `InitializeAll()` iterates over its list of SYSLOOP modules, calling `SYSLOOP.Initialize()` on each.
 * `InitializeAll()` then calls `GAMEMAIN.Initialize()`
 
-ASIDE: The reason for this order is that it's easy for a module to call its dependent modules, but not so easy for dependent modules to call its parent. To avoid cross-depencies, the convention I've chosen is to assume that dependent modules (managers, essentially) "do their thing" independently, and then GAMEMAIN can inspect them and decide what to do. GAMEMAIN is the boss, and submodules are minions. The submodules can have their own submodules too. If a submodule needs information from another module, GAMEMAIN must make it available in a global module.
+ASIDE: The reason for this order is that it's easy for a module to call its dependent modules, but not so easy for dependent modules to call its parent. To avoid cross-depencies, the convention I've chosen is to assume that dependent modules (managers, essentially) "do their thing" independently, and then GAMEMAIN can inspect them and decide what to do. GAMEMAIN is the boss, and submodules are minions. The submodules can have their own submodules too. If a submodule needs information from another module, GAMEMAIN must make it available in a global module. Alternatively, global information can be stored in a data storage module that does not include anything other than its own submodules.
 
 **Registering to receive Game Startup Events**
 

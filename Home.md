@@ -17,7 +17,7 @@ I've chosen standard plugin-free technologies that I think are cleanly-architect
 * The web client is Javascript EC5 and HTML5 structured within Durandal, a modular MVVM web application framework. Durandal uses KnockoutJS, Bootstrap (2.3.2), and Handlebars for its underlying technology. More importantly, it uses RequireJS to enable modular development. 
 * The build environment is MimosaJS, which is built on NodeJS and NPM. The development webserver is implemented in Node using Express. Git and Bower are used for source control and package management. 
 
-Although I'm using OS X, this project should also build on Linux and Windows. I've tested Ubuntu 12.04LTS running in a VirtualBox VM on Windows, and also Windows 8.1 64bit. I am using Chrome as my main development browser; this project is not designed for broad browser compatibility at this point.
+Although I'm using OS X, this project should also build on Linux and Windows. I've tested Ubuntu 12.04LTS running in a VirtualBox VM on Windows, and also Windows 8.1 64bit. I am using Chrome as my main development browser; this project is not designed for broad browser compatibility at this point in time, though I am using standards-based technology that should be stable across modern desktop browsers.
 
 
 ## Acknowledgements

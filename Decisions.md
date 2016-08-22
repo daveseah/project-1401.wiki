@@ -7,9 +7,3 @@ The web framework I've chosen is Rob Eisenberg's [Durandal](http://durandaljs.co
 One of the principles I have is to use tools that are "universal and ubiqitous" , so why didn't I stick with a hugely popular framework like Angular or Ember? I just didn't like the way that they were unopinionated about good development practice, yet forced you to do tasks "their way". They struck me as frameworks that weren't developed with clear architectural concepts in mind---at least, I could tell from the documentation and tutorials available at the time. Instead, they implement specific solutions to common problems without committing to a specific approach to web application code design. For experience web app developers, that might be useful, but I am starting from scratch and WANT to have some good scaffolding in place. I also have no patience or ability to remember arbitrary conventions, so Durandal provided a better fit by providing detailed documentation for a workable shell that I could learn from. 
 
 On a side note, the Angular team later hired Robert Eisenberg to help make their 2.0 version, so my selection of an off-brand framework is perhaps more visionary in that light ;-)
-
-## 2016: On Selecting Gulp and Durandal
-
-I've switched to [Gulp](http://gulpjs.com) from Mimosa because it seemed easier to write extensions with it. The idea of 'code as configuration' was very appealing, and very Javascript-y. 
-
-Of interest: Rob Eisenberg left the Angular team after several months and started a new framework that supercedes Durandal. It's called [Aurelia](http://aurelia.io/). I haven't looked at it, but I'm very curious to see what he's done to approach what he considers his ideal framework!
